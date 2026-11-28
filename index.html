@@ -183,13 +183,16 @@
 
   <main>
     <img class="logo" src="img/biobubbels-logo-primair-donkergroen.svg" alt="Biobubbels — biologisch mousserend">
-    <h1>Onze website bruist bijna.</h1>
-    <p>We zijn hard aan het werk om iets moois voor je klaar te zetten.<br>Kom binnenkort terug, of <a href="mailto:info@biobubbels.nl">mail ons op info@biobubbels.nl</a>
+    <h1>Onze website bruist alvast.</h1>
+    <p>Achter de schermen gebeurt op dit moment niet zo veel. Wil je meer weten <a href="mailto:info@biobubbels.nl">mail ons op info@biobubbels.nl</a>
 </p>
   </main>
 
   <footer>
-    &copy; 2026 Biobubbels ● <a href="https://structuredchaos.nl/" target="_blank" rel="noopener noreferrer">Onderdeel van Structured Chaos B.V.</a><br>
+    &copy; <span id="year">2026</span> Biobubbels ● <a href="https://structuredchaos.nl/" target="_blank" rel="noopener noreferrer">Onderdeel van Structured Chaos B.V.</a><br>
   </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
